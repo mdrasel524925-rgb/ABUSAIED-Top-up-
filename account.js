@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (NICKNAME ABUSAIED Top-up 
 // =======================================================
-var website_name = "YASIN";
+var website_name = "ABUSAIED Top-up 
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
@@ -17,7 +17,7 @@ var telegram_group_link = "telegram group link";
 // YOUTUBE CHANNEL LINK
 // =======================================================
 var youtube_channel_link = "YouTube channel link";
-
+https://youtube.com/@ajaira_publicbd?si=wSVRxRtAH04C5Awa
 // =======================================================
 // NOTIFICATION TEXT
 // =======================================================
